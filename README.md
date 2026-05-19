@@ -1,4 +1,4 @@
-# LLM Gateway
+# Claude Code Gateway
 
 **突破Claude Code只能配置一个“模型提供商”的限制**，以便将手里的多中订阅都集中到Claude Code中按需灵活使用。
 
